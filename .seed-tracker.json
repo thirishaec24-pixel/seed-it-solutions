@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T09:43:40.166Z",
+  "lastSynced": "2026-12-18T09:50:56.326Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -206,6 +206,25 @@
         "python3"
       ],
       "lastSolvedAt": "2026-12-18T09:43:40.166Z"
+    },
+    "Q0.10": {
+      "questionId": "Q0.10",
+      "title": "Check Odd or Even Number",
+      "slug": "basic-level-0-datatypes-10",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.10-check-odd-or-even-number",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-18T09:50:56.326Z"
     }
   },
   "projects": []
