@@ -52,8 +52,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.21-format-two-numbers-with-width-padding",
       "lastSolvedAt": "2026-12-18T07:05:45.543Z"
+    },
+    "Q0.23": {
+      "questionId": "Q0.23",
+      "title": "Size of Integer in Bytes",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.23-size-of-integer-in-bytes",
+      "lastSolvedAt": "2026-12-18T07:05:53.625Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T07:05:45.543Z"
+  "lastSynced": "2026-12-18T07:05:53.625Z"
 }
