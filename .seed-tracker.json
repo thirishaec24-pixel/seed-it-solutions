@@ -1,5 +1,6 @@
 {
-  "version": 1,
+  "version": "2.0.0",
+  "lastSynced": "2026-12-18T08:56:22.294Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -91,8 +92,26 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign",
       "lastSolvedAt": "2026-12-18T07:06:08.042Z"
+    },
+    "Q0.2": {
+      "questionId": "Q0.2",
+      "title": "Print Newline Escape Sequence",
+      "slug": "basic-level-0-datatypes-2",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.2-print-newline-escape-sequence",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-18T08:56:22.294Z"
     }
   },
-  "projects": [],
-  "lastSynced": "2026-12-18T07:06:08.042Z"
+  "projects": []
 }
